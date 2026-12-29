@@ -5,3 +5,6 @@ edition = "2021"
 description = "Atto OS fault foundation: deterministic fault plans and LCG PRNG"
 
 [dependencies]
+
+[dev-dependencies]
+attos-time = { git = "https://github.com/atto-os/atto-os-time", rev = "121c4da905fc4b2ff8b800009da769d0529e504f" }
